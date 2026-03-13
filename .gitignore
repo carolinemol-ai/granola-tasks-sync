@@ -1,0 +1,22 @@
+# Sensitive files
+credentials.json
+token.pickle
+
+# Generated files
+synced_items.json
+config.json
+
+# Logs
+*.log
+output.log
+error.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# macOS
+.DS_Store
